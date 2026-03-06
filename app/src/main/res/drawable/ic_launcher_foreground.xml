@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M54,28 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <!-- Rays -->
+    <path
+        android:strokeColor="#FFD600"
+        android:strokeWidth="3"
+        android:pathData="M54,14 L54,18 M54,38 L54,42 M40,28 L36,28 M68,28 L72,28 M44,18 L42,14 M64,38 L66,42 M44,38 L42,42 M64,18 L66,14" />
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,50 C72,44 67,40 62,40 C59,40 56,41 54,43 C52,40 49,38 45,38 C39,38 34,43 34,49 C31,50 28,53 28,57 C28,62 32,66 37,66 L72,66 C77,66 81,62 81,57 C81,53 77,50 72,50 Z" />
+</vector>
